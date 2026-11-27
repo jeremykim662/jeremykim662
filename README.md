@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi!
 
 I'm Jeremy a college student interested in how code can automate and solve many of my lifes problems
 
