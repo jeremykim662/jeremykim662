@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-I'm Jeremy a college student interested in software egineering 
+I'm Jeremy a college student interested in how code can automate and solve many of my lifes problems
 
-I mostly work on back-end stuff and
+Outside of coding though, I really love video games, sports, chess, cooking, rock climbing, hiking, weightlifting, and as you'll see often Pokémon.
 
 This profile is where I just upload fun stuff to me. Most of the projects you'll see are from a problem I had and then a means to fix that problem.
 
